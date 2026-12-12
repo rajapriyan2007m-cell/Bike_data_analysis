@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bike Market Analysis Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>BIKE ANALYTICS</h2>
+
+        <nav>
+            <a href="#overview">Dashboard</a>
+            <a href="#brands">Brand Analysis</a>
+            <a href="#pricing">Price Analysis</a>
+            <a href="#performance">Performance</a>
+            <a href="#preference">Buyer Preference</a>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header>
+            <h1>Bike Market Analysis</h1>
+            <p>Business Intelligence Dashboard</p>
+        </header>
+
+        <!-- KPI Cards -->
+        <section class="kpi-container" id="overview">
+
+            <div class="kpi-card">
+                <h3>Total Bikes</h3>
+                <h2 id="totalBikes">Loading...</h2>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Total Brands</h3>
+                <h2 id="totalBrands">Loading...</h2>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Average Mileage</h3>
+                <h2 id="avgMileage">Loading...</h2>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Average Price</h3>
+                <h2 id="avgPrice">Loading...</h2>
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+        <section class="charts-container">
+
+            <div class="chart-card" id="brands">
+                <h3>Brand-wise Bike Count</h3>
+                <canvas id="brandChart"></canvas>
+            </div>
+
+            <div class="chart-card" id="pricing">
+                <h3>Segment-wise Price Analysis</h3>
+                <canvas id="priceChart"></canvas>
+            </div>
+
+            <div class="chart-card" id="performance">
+                <h3>Mileage Analysis</h3>
+                <canvas id="mileageChart"></canvas>
+            </div>
+
+            <div class="chart-card" id="preference">
+                <h3>Buyer Preference</h3>
+                <canvas id="preferenceChart"></canvas>
+            </div>
+
+        </section>
+
+        <!-- Bike Data Table -->
+        <section class="table-container">
+
+            <h2>Bike Dataset Records</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Brand</th>
+                        <th>Model</th>
+                        <th>CC</th>
+                        <th>Segment</th>
+                        <th>Mileage</th>
+                        <th>On Road Price</th>
+                    </tr>
+                </thead>
+
+                <tbody id="bikeTable">
+                    <tr>
+                        <td colspan="6">Waiting for API connection...</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="js/dashboard.js"></script>
+    <script src="js/chart.js"></script>
+
+</body>
+</html>
